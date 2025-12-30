@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form ke Formspree</title>
+</head>
+<body>
+
+  <h2>Form Pendaftaran</h2>
+
+  <form action="https://formspree.io/f/mjkndpoq" method="POST">
+    
+    <!-- 1. Nama -->
+    <label>Nama Lengkap</label><br>
+    <input type="text" name="nama" required><br><br>
+
+    <!-- 2. Email -->
+    <label>Email</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <!-- 3. Password -->
+    <label>Password</label><br>
+    <input type="password" name="password" required><br><br>
+
+    <!-- 4. No HP -->
+    <label>No HP</label><br>
+    <input type="tel" name="no_hp"><br><br>
+
+    <!-- 5. Alamat -->
+    <label>Alamat</label><br>
+    <textarea name="alamat"></textarea><br><br>
+
+    <!-- Optional -->
+    <input type="hidden" name="_subject" value="Form Pendaftaran Baru">
+
+    <button type="submit">Kirim</button>
+  </form>
+
+</body>
+</html>
